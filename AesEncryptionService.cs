@@ -38,7 +38,7 @@ namespace AESClientApp
                 return Convert.ToBase64String(encryptedBytes);
             }
         }
-        public string Decrypt(string cipherText)
+        public string DecryptString(string cipherText)
         {
             using (Aes aesAlg = Aes.Create())
             {

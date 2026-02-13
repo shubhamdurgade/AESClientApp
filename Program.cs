@@ -8,9 +8,9 @@ namespace AESClientApp
 {
     public class Program
     {
-        private const string clientId = "TestClient01";
-        private const string Base64Key = "bWluZHN0b25lMTIzNDU2Nzg5MGFiY2RlZg==";
-        private const string Base64IV = "MTIzNDU2Nzg5MGFiY2RlZg==";
+        private const string clientId = "TestClient02";
+        private const string Base64Key = "g2vTQ4THJZyhQF0Ed3Jt7NsBQbk+xhLthVBGhzt3eQM=";
+        private const string Base64IV = "MhSVGLqOE4sVkL0GD7ACwA==";
 
         private const string ApiBAseUrl = "https://localhost:7100/";
         static async Task Main(string[] args)
